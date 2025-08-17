@@ -1,0 +1,1 @@
+worker: python redcard_bot.py
